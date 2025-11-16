@@ -1,0 +1,68 @@
+/**
+ * Стили для страницы настроек Elementor to Telegram
+ */
+
+.e2t-settings-wrapper {
+    max-width: 800px;
+}
+
+.e2t-settings-wrapper .form-table th {
+    width: 200px;
+    padding: 20px 10px 20px 0;
+}
+
+.e2t-settings-wrapper .form-table td {
+    padding: 15px 10px;
+}
+
+.e2t-settings-wrapper input[type="text"],
+.e2t-settings-wrapper textarea {
+    width: 100%;
+    max-width: 600px;
+}
+
+.e2t-settings-wrapper .description {
+    margin-top: 8px;
+    color: #666;
+    font-style: italic;
+}
+
+.e2t-settings-wrapper h2 {
+    margin-top: 30px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+#e2t-test-result .notice {
+    margin: 0;
+    padding: 10px;
+}
+
+#e2t-test-result .notice p {
+    margin: 0;
+}
+
+.e2t-info-box {
+    background: #f0f6fc;
+    border-left: 4px solid #0073aa;
+    padding: 12px;
+    margin: 20px 0;
+}
+
+.e2t-info-box h4 {
+    margin-top: 0;
+    color: #0073aa;
+}
+
+.e2t-info-box p {
+    margin: 8px 0;
+}
+
+.e2t-info-box ul {
+    margin: 8px 0;
+    padding-left: 20px;
+}
+
+.e2t-info-box li {
+    margin: 5px 0;
+}
